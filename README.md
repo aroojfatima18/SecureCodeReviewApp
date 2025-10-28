@@ -1,31 +1,42 @@
 # 🔒 Secure Code Review App
 
-## 📘 Overview
-This is a **Secure Code Review Application** created as part of my **CodeAlpha Internship**.  
-It helps developers and security learners identify vulnerabilities in their code and provides suggestions to fix them.
+## 🧩 Overview  
+The **Secure Code Review App** is a tool designed to analyze source code and identify potential security vulnerabilities.  
+It helps developers detect insecure coding practices and improve code quality before deployment.
 
 ---
 
-## 🧠 Features
-- 📁 Upload code files for security analysis  
-- 🛡️ Detects common coding vulnerabilities  
-- 💬 Gives recommendations and fixes  
-- 🌐 Simple and user-friendly web interface  
+## 🚀 Features  
+- Detects common security flaws such as:
+  - SQL Injection  
+  - Cross-Site Scripting (XSS)  
+  - Hardcoded credentials  
+  - Insecure file handling  
+- Generates a summary report of identified issues  
+- Supports multiple file types and programming languages  
+- Easy-to-use interface for uploading and reviewing code  
 
 ---
 
-## 🛠️ Technologies Used
-- **Python (Flask Framework)**  
-- **HTML, CSS, JavaScript**  
-- **Security libraries and linters**  
-- **Bootstrap (for UI styling)**  
+## 🛠️ How It Works  
+1. The user uploads the source code files.  
+2. The app scans the code for patterns linked to security vulnerabilities.  
+3. A report is generated, listing all the potential issues with suggestions for fixing them.
 
 ---
 
-## 🚀 How to Run
+## ⚙️ Installation  
+If you want to run this project locally (optional):
 
-Follow these simple steps to run the project on your system 👇  
+```bash
+# Clone the repository
+git clone https://github.com/yourusername/SecureCodeReviewApp.git
 
-1. **Clone the repository**
-   ```bash
-   git clone https://github.com/yourusername/SecureCodeReviewApp.git
+# Navigate to project folder
+cd SecureCodeReviewApp
+
+# (Optional) Install dependencies
+pip install -r requirements.txt
+
+# Run the app
+python app.py
